@@ -2,7 +2,7 @@
 #![deny(unsafe_op_in_unsafe_fn)]
 use core::slice;
 
-/// Calculates the SD of an array of integers passed in as a JSON array. Return value will be rounded down.
+/// Calculates the SD of an array of integers passed in as a JSON array. Returns a float.
 ///
 /// # Safety
 /// The caller needs to ensure that `msg` is a valid pointer, and points to a slice with `msg_len` items
